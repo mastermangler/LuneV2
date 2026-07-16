@@ -1,0 +1,6 @@
+{
+  "name": "Lune",
+  "description": "A premium, privacy-first mobile ecosystem combining sophisticated sleep analytics and highly adaptive menstrual cycle tracking, wrapped inside the Moonlight design language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
